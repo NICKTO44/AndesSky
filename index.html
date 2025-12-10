@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vuela en parapente sobre el Valle Sagrado de los Incas en Urubamba, Cusco. Experiencia única con vistas espectaculares.">
+    <title>Andes Sky Paragliding | Urubamba - Valle Sagrado</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M20 5 L35 35 L20 28 L5 35 Z" fill="currentColor"/>
+                    <circle cx="20" cy="12" r="3" fill="white"/>
+                </svg>
+                <span>ANDES SKY</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" data-es="Inicio" data-en="Home">Inicio</a></li>
+                <li><a href="#experience" data-es="Experiencia" data-en="Experience">Experiencia</a></li>
+                <li><a href="#gallery" data-es="Galería" data-en="Gallery">Galería</a></li>
+                <li><a href="#safety" data-es="Seguridad" data-en="Safety">Seguridad</a></li>
+                <li><a href="#contact" class="nav-cta" data-es="Reservar" data-en="Book Now">Reservar</a></li>
+                <!-- Language Toggle dentro del menú móvil -->
+                <li class="nav-language">
+                    <div class="language-toggle-mobile">
+                        <button class="lang-btn active" data-lang="es">ES</button>
+                        <button class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                </li>
+            </ul>
+            <!-- Language Toggle Desktop -->
+            <div class="language-toggle-desktop">
+                <button class="lang-btn active" data-lang="es">ES</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Video Background -->
+        <div class="video-background">
+            <!-- Sistema de Playlist de Videos -->
+            <video id="heroVideo" autoplay muted playsinline>
+                <source id="videoSource" src="video/parap.mp4" type="video/mp4">
+                Tu navegador no soporta el tag de video.
+            </video>
+            
+            <!-- Overlay oscuro para legibilidad del texto -->
+            <div class="video-overlay"></div>
+            
+            <!-- Indicadores de Video (opcional) -->
+            <div class="video-indicators">
+                <span class="indicator active" data-video="0"></span>
+                <span class="indicator" data-video="1"></span>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="reveal-text" data-es="VUELA SOBRE EL" data-en="FLY OVER THE">VUELA SOBRE EL</span><br>
+                <span class="reveal-text delay-1" data-es="VALLE SAGRADO" data-en="SACRED VALLEY">VALLE SAGRADO</span>
+            </h1>
+            <p class="hero-subtitle reveal-text delay-2" data-es="Experimenta la libertad del vuelo en parapente sobre las majestuosas montañas de Urubamba, Cusco" data-en="Experience the freedom of paragliding over the majestic mountains of Urubamba, Cusco">
+                Experimenta la libertad del vuelo en parapente sobre las majestuosas montañas de Urubamba, Cusco
+            </p>
+            <div class="hero-cta reveal-text delay-3">
+                <a href="#contact" class="btn btn-primary" data-es="Reserva tu Vuelo" data-en="Book Your Flight">Reserva tu Vuelo</a>
+                <a href="#experience" class="btn btn-secondary" data-es="Conoce Más" data-en="Learn More">Conoce Más</a>
+            </div>
+           
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-es="La Experiencia de Tu Vida" data-en="The Experience of a Lifetime">La Experiencia de Tu Vida</h2>
+                <p class="section-subtitle" data-es="Descubre por qué somos la mejor opción para volar en el Valle Sagrado" data-en="Discover why we are the best choice to fly in the Sacred Valley">
+                    Descubre por qué somos la mejor opción para volar en el Valle Sagrado
+                </p>
+            </div>
+            
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="card-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="30" r="25" stroke="currentColor" stroke-width="2"/>
+                            <path d="M30 15 L30 30 L40 35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-es="15-20 Minutos" data-en="15-20 Minutes">15-20 Minutos</h3>
+                    <p data-es="Duración promedio del vuelo sobre paisajes espectaculares" data-en="Average flight duration over spectacular landscapes">
+                        Duración promedio del vuelo sobre paisajes espectaculares
+                    </p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="card-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path d="M15 40 L30 15 L45 40 M20 35 L40 35" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M30 25 L30 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-es="Vistas 360°" data-en="360° Views">Vistas 360°</h3>
+                    <p data-es="Del Valle Sagrado, nevados y ruinas incas desde el cielo" data-en="Of the Sacred Valley, snow-capped mountains and Inca ruins from the sky">
+                        Del Valle Sagrado, nevados y ruinas incas desde el cielo
+                    </p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="card-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path d="M30 10 L35 25 L50 25 L38 35 L43 50 L30 40 L17 50 L22 35 L10 25 L25 25 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-es="Pilotos Certificados" data-en="Certified Pilots">Pilotos Certificados</h3>
+                    <p data-es="Con años de experiencia y certificaciones internacionales" data-en="With years of experience and international certifications">
+                        Con años de experiencia y certificaciones internacionales
+                    </p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="card-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect x="15" y="20" width="30" height="25" stroke="currentColor" stroke-width="2" rx="2"/>
+                            <path d="M20 20 L20 15 C20 12 22 10 25 10 L35 10 C38 10 40 12 40 15 L40 20" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="30" cy="32" r="4" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 data-es="Fotos & Videos" data-en="Photos & Videos">Fotos & Videos</h3>
+                    <p data-es="Capturamos tu aventura con cámaras profesionales incluidas" data-en="We capture your adventure with professional cameras included">
+                        Capturamos tu aventura con cámaras profesionales incluidas
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-es="Galería" data-en="Gallery">Galería</h2>
+                <p class="section-subtitle" data-es="Momentos capturados desde el cielo del Valle Sagrado" data-en="Moments captured from the sky of the Sacred Valley">
+                    Momentos capturados desde el cielo del Valle Sagrado
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Imagen 1 -->
+                <div class="gallery-item">
+                    <img src="images/imagen1.webp" alt="Vista aérea del Valle Sagrado" class="gallery-image" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p data-es="Vista aérea del Valle" data-en="Aerial view of the Valley">Vista aérea del Valle</p>
+                    </div>
+                </div>
+                
+                <!-- Imagen 2 -->
+                <div class="gallery-item">
+                    <img src="images/imagen2.jpg" alt="Despegue en Urubamba" class="gallery-image" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p data-es="Despegue en Urubamba" data-en="Takeoff in Urubamba">Despegue en Urubamba</p>
+                    </div>
+                </div>
+                
+                <!-- Imagen 3 -->
+                <div class="gallery-item">
+                    <img src="images/imagen3.jpg" alt="Nevados al horizonte" class="gallery-image" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p data-es="Nevados al horizonte" data-en="Snow peaks on horizon">Nevados al horizonte</p>
+                    </div>
+                </div>
+                
+                <!-- Imagen 4 -->
+                <div class="gallery-item">
+                    <img src="images/imagen4.jpeg" alt="Aterrizaje suave" class="gallery-image" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p data-es="Aterrizaje suave" data-en="Smooth landing">Aterrizaje suave</p>
+                    </div>
+                </div>
+                
+                <!-- Imagen 5 -->
+                <div class="gallery-item">
+                    <img src="images/imagen5.webp" alt="Vistas panorámicas" class="gallery-image" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p data-es="Vistas panorámicas" data-en="Panoramic views">Vistas panorámicas</p>
+                    </div>
+                </div>
+                
+                <!-- Imagen 6 -->
+                <div class="gallery-item">
+                    <img src="images/imagen6.jpg" alt="Aventura en pareja" class="gallery-image" loading="lazy">
+                    <div class="gallery-overlay">
+                        <p data-es="Aventura en pareja" data-en="Couple adventure">Aventura en pareja</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Section -->
+    <section id="safety" class="safety">
+        <div class="container">
+            <div class="safety-content">
+                <div class="safety-text">
+                    <h2 class="section-title" data-es="Tu Seguridad es Nuestra Prioridad" data-en="Your Safety is Our Priority">Tu Seguridad es Nuestra Prioridad</h2>
+                    <div class="safety-features">
+                        <div class="safety-feature">
+                            <div class="feature-number">01</div>
+                            <div class="feature-content">
+                                <h4 data-es="Equipamiento Certificado" data-en="Certified Equipment">Equipamiento Certificado</h4>
+                                <p data-es="Utilizamos parapentes de última generación con certificación internacional EN/LTF, revisados constantemente." data-en="We use latest generation paragliders with international EN/LTF certification, constantly reviewed.">
+                                    Utilizamos parapentes de última generación con certificación internacional EN/LTF, revisados constantemente.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="safety-feature">
+                            <div class="feature-number">02</div>
+                            <div class="feature-content">
+                                <h4 data-es="Pilotos Profesionales" data-en="Professional Pilots">Pilotos Profesionales</h4>
+                                <p data-es="Todos nuestros pilotos cuentan con licencia APPI/IPPI y más de 5 años de experiencia volando en el Valle Sagrado." data-en="All our pilots have APPI/IPPI license and over 5 years of experience flying in the Sacred Valley.">
+                                    Todos nuestros pilotos cuentan con licencia APPI/IPPI y más de 5 años de experiencia volando en el Valle Sagrado.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="safety-feature">
+                            <div class="feature-number">03</div>
+                            <div class="feature-content">
+                                <h4 data-es="Seguro de Accidentes" data-en="Accident Insurance">Seguro de Accidentes</h4>
+                                <p data-es="Cada vuelo incluye seguro de accidentes personales y responsabilidad civil completo para tu tranquilidad." data-en="Each flight includes complete personal accident and liability insurance for your peace of mind.">
+                                    Cada vuelo incluye seguro de accidentes personales y responsabilidad civil completo para tu tranquilidad.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="safety-feature">
+                            <div class="feature-number">04</div>
+                            <div class="feature-content">
+                                <h4 data-es="Condiciones Meteorológicas" data-en="Weather Conditions">Condiciones Meteorológicas</h4>
+                                <p data-es="Monitoreamos constantemente las condiciones climáticas. Solo volamos cuando es 100% seguro." data-en="We constantly monitor weather conditions. We only fly when it's 100% safe.">
+                                    Monitoreamos constantemente las condiciones climáticas. Solo volamos cuando es 100% seguro.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="safety-visual">
+                    <div class="safety-badge">
+                        <svg width="200" height="200" viewBox="0 0 200 200" fill="none">
+                            <circle cx="100" cy="100" r="90" stroke="currentColor" stroke-width="3"/>
+                            <path d="M100 30 L120 80 L170 80 L130 110 L145 160 L100 130 L55 160 L70 110 L30 80 L80 80 Z" fill="currentColor"/>
+                            <text x="100" y="190" text-anchor="middle" fill="currentColor" font-size="14" font-weight="bold">CERTIFIED</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="section-title" data-es="¿Listo para Volar?" data-en="Ready to Fly?">¿Listo para Volar?</h2>
+                    <p class="contact-description" data-es="Contáctanos por WhatsApp y reserva tu aventura en el Valle Sagrado. Respondemos rápido y en tu idioma." data-en="Contact us via WhatsApp and book your adventure in the Sacred Valley. We respond quickly and in your language.">
+                        Contáctanos por WhatsApp y reserva tu aventura en el Valle Sagrado. Respondemos rápido y en tu idioma.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <div>
+                                <h4 data-es="Ubicación" data-en="Location">Ubicación</h4>
+                                <p>Urubamba, Valle Sagrado<br>Cusco, Perú</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <div>
+                                <h4 data-es="Horario" data-en="Schedule">Horario</h4>
+                                <p data-es="Todos los días" data-en="Every day">Todos los días</p>
+                                <p>7:00 AM - 5:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pricing-info">
+                        <h3 data-es="Precios desde" data-en="Prices from">Precios desde</h3>
+                        <div class="price">S/. 250 <span data-es="por persona" data-en="per person">por persona</span></div>
+                        <p class="price-note" data-es="Incluye: Vuelo, fotos, videos, seguro y transporte" data-en="Includes: Flight, photos, videos, insurance and transportation">
+                            Incluye: Vuelo, fotos, videos, seguro y transporte
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <h3 data-es="Envíanos un Mensaje" data-en="Send us a Message">Envíanos un Mensaje</h3>
+                        
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name" data-es="Tu Nombre" data-en="Your Name">Tu Nombre</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="tel" id="phone" required>
+                            <label for="phone" data-es="Teléfono / WhatsApp" data-en="Phone / WhatsApp">Teléfono / WhatsApp</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="number" id="people" min="1" max="10" required>
+                            <label for="people" data-es="Número de Personas" data-en="Number of People">Número de Personas</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="date" id="date" required>
+                            <label for="date" data-es="Fecha Preferida" data-en="Preferred Date">Fecha Preferida</label>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" rows="4"></textarea>
+                            <label for="message" data-es="Mensaje Adicional (Opcional)" data-en="Additional Message (Optional)">Mensaje Adicional (Opcional)</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-whatsapp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="currentColor"/>
+                            </svg>
+                            <span data-es="Enviar por WhatsApp" data-en="Send via WhatsApp">Enviar por WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 5 L35 35 L20 28 L5 35 Z" fill="currentColor"/>
+                            <circle cx="20" cy="12" r="3" fill="white"/>
+                        </svg>
+                        <span>ANDES SKY</span>
+                    </div>
+                    <p data-es="Tu aventura en el cielo del Valle Sagrado" data-en="Your adventure in the sky of the Sacred Valley">
+                        Tu aventura en el cielo del Valle Sagrado
+                    </p>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="TripAdvisor">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="8" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="16" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                            <path d="M2 12h3M19 12h3M12 6V4" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Andes Sky Paragliding. <span data-es="Todos los derechos reservados" data-en="All rights reserved">Todos los derechos reservados</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
